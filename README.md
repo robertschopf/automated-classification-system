@@ -109,7 +109,7 @@ The project will involve a standard data science workflow. This includes underst
 ---
 
 ## 🔗 **Links**
-* Link to Google Colab Notebook: [https://colab.research.google.com/drive/1A2FYZacpN4Ck65cxiW-7rqkyu40NLjad#scrollTo=4al3YbIhmm9K](https://colab.research.google.com/drive/1A2FYZacpN4Ck65cxiW-7rqkyu40NLjad#scrollTo=4al3YbIhmm9K)
+* [Link to Google Colab Notebook:](https://colab.research.google.com/drive/1A2FYZacpN4Ck65cxiW-7rqkyu40NLjad#scrollTo=4al3YbIhmm9K)
 
 ---
 
