@@ -1,8 +1,0 @@
-# Copy the downloaded CSV file into the repository folder
-cp /content/data.csv/MyDrive/Datasets/vehicle.csv
-
-# Stage the CSV file for commit
-git add file.csv
-
-# Commit the file with a message
-git commit -m "Add CSV file from Google Drive"
